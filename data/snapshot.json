@@ -1,7 +1,7 @@
 {
-  "captured": "2026-11-24",
+  "captured": "2026-12-11",
   "github": {
-    "owned": 28,
+    "owned": 27,
     "forks": 0,
     "archived": 2,
     "titled": 19,
@@ -191,7 +191,7 @@
         "stars": 0
       },
       {
-        "name": "marklog",
+        "name": "narthex",
         "language": null,
         "topics": [],
         "stars": 0
@@ -216,12 +216,6 @@
           "point-cloud",
           "rattler-build"
         ],
-        "stars": 0
-      },
-      {
-        "name": "oxidist",
-        "language": null,
-        "topics": [],
         "stars": 0
       },
       {
@@ -264,12 +258,6 @@
           "static-analysis",
           "vale"
         ],
-        "stars": 0
-      },
-      {
-        "name": "qgis-plugin-template",
-        "language": null,
-        "topics": [],
         "stars": 0
       },
       {
@@ -403,6 +391,12 @@
           "umcs",
           "wnozigp"
         ],
+        "stars": 0
+      },
+      {
+        "name": "weft",
+        "language": null,
+        "topics": [],
         "stars": 0
       }
     ]
@@ -746,8 +740,8 @@
         },
         {
           "name": "isolock",
-          "version": "0.1.0",
-          "published": "2026-11-24",
+          "version": "0.2.1",
+          "published": "2026-12-11",
           "description": "Dedicated dependency airlock manager",
           "reserved": false,
           "url": "https://prefix.dev/channels/@archont561/archont561/packages/isolock"

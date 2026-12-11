@@ -9,7 +9,7 @@
 [![Packages: 22](assets/badges/nav-packages.svg)](https://archont561.github.io/packages/)
 <br/>
 
-[![GitHub: 28](assets/badges/nav-github.svg)](https://github.com/Archont561?tab=repositories)
+[![GitHub: 27](assets/badges/nav-github.svg)](https://github.com/Archont561?tab=repositories)
 [![llms.txt: agents](assets/badges/nav-llms.svg)](https://archont561.github.io/llms.txt)
 
 </div>
@@ -57,7 +57,7 @@ lists every repository. Stack and registry chips come from the captured snapshot
 </p>
 
 <p align="center">
-  <a href="https://github.com/Archont561/archont561.github.io" title="Every project: Field notes, architecture and install guides for all 28 repositories, plus search and llms.txt."><img src="assets/cards/all-projects.svg" width="49%" alt="Every project: Field notes, architecture and install guides for all 28 repositories, plus search and llms.txt."></a>
+  <a href="https://github.com/Archont561/archont561.github.io" title="Every project: Field notes, architecture and install guides for all 27 repositories, plus search and llms.txt."><img src="assets/cards/all-projects.svg" width="49%" alt="Every project: Field notes, architecture and install guides for all 27 repositories, plus search and llms.txt."></a>
 </p>
 
 ## `> cat contribution.log`
@@ -117,8 +117,8 @@ Maven Central  io.github.archont561    published 0   (reserved names: 1)
 R-universe     archont561              published 0   (reserved names: 1)
 Conda          archont561/archont561   packages 10
 Conda          archont561/geospatial   packages 0
-latest         isolock 0.1.0 · Conda · 2026-11-24
-source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-11-24
+latest         isolock 0.2.1 · Conda · 2026-12-11
+source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-11
 ```
 <!-- registry:end -->
 
@@ -146,10 +146,10 @@ rather than hand-tuned. No badge service is involved.
 
 <!-- repo-hygiene:start -->
 ```text
-public repositories   28  (authored: 28, forks: 0, archived: 2)
-topic metadata        19/28 repositories
+public repositories   27  (authored: 27, forks: 0, archived: 2)
+topic metadata        19/27 repositories
 primary languages     Python 11 · TypeScript 5 · Rust 3 · Astro 1
-source                GitHub REST, captured 2026-11-24
+source                GitHub REST, captured 2026-12-11
 ```
 <!-- repo-hygiene:end -->
 
