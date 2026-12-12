@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-11",
+  "captured": "2026-12-12",
   "github": {
     "owned": 27,
     "forks": 0,
@@ -141,6 +141,12 @@
           "rattler-build",
           "windows"
         ],
+        "stars": 0
+      },
+      {
+        "name": "crossgrain",
+        "language": null,
+        "topics": [],
         "stars": 0
       },
       {
@@ -391,12 +397,6 @@
           "umcs",
           "wnozigp"
         ],
-        "stars": 0
-      },
-      {
-        "name": "weft",
-        "language": null,
-        "topics": [],
         "stars": 0
       }
     ]
@@ -740,8 +740,8 @@
         },
         {
           "name": "isolock",
-          "version": "0.2.1",
-          "published": "2026-12-11",
+          "version": "0.2.2",
+          "published": "2026-12-12",
           "description": "Dedicated dependency airlock manager",
           "reserved": false,
           "url": "https://prefix.dev/channels/@archont561/archont561/packages/isolock"
