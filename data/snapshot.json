@@ -1,14 +1,14 @@
 {
-  "captured": "2026-12-12",
+  "captured": "2026-12-13",
   "github": {
     "owned": 27,
     "forks": 0,
     "archived": 2,
-    "titled": 19,
+    "titled": 20,
     "languages": [
       {
         "name": "Python",
-        "count": 11
+        "count": 12
       },
       {
         "name": "TypeScript",
@@ -145,8 +145,19 @@
       },
       {
         "name": "crossgrain",
-        "language": null,
-        "topics": [],
+        "language": "Python",
+        "topics": [
+          "build-automation",
+          "ci",
+          "cli",
+          "developer-tools",
+          "monorepo",
+          "pixi",
+          "python",
+          "task-graph",
+          "task-runner",
+          "workspace"
+        ],
         "stars": 0
       },
       {
@@ -488,6 +499,14 @@
       "account": "Archont561",
       "url": "https://pypi.org/user/Archont561/",
       "packages": [
+        {
+          "name": "crossgrain",
+          "version": "0.0.0",
+          "published": "2026-12-13",
+          "description": "Placeholder Python package",
+          "reserved": true,
+          "url": "https://pypi.org/project/crossgrain/"
+        },
         {
           "name": "geoquery-py",
           "version": "0.0.0",

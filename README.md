@@ -110,7 +110,7 @@ a `0.0.0` stub or a registered but unbuilt package is never presented as a publi
 <!-- registry:start -->
 ```text
 npm            @archont561             published 5   (reserved names: 4)
-PyPI           Archont561              published 5   (reserved names: 3)
+PyPI           Archont561              published 5   (reserved names: 4)
 crates.io      Archont561              published 2   (reserved names: 9)
 NuGet          Archont561              published 0   (reserved names: 1)
 Maven Central  io.github.archont561    published 0   (reserved names: 1)
@@ -118,7 +118,7 @@ R-universe     archont561              published 0   (reserved names: 1)
 Conda          archont561/archont561   packages 10
 Conda          archont561/geospatial   packages 0
 latest         isolock 0.2.2 · Conda · 2026-12-12
-source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-12
+source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-13
 ```
 <!-- registry:end -->
 
@@ -147,9 +147,9 @@ rather than hand-tuned. No badge service is involved.
 <!-- repo-hygiene:start -->
 ```text
 public repositories   27  (authored: 27, forks: 0, archived: 2)
-topic metadata        19/27 repositories
-primary languages     Python 11 · TypeScript 5 · Rust 3 · Astro 1
-source                GitHub REST, captured 2026-12-12
+topic metadata        20/27 repositories
+primary languages     Python 12 · TypeScript 5 · Rust 3 · Astro 1
+source                GitHub REST, captured 2026-12-13
 ```
 <!-- repo-hygiene:end -->
 
