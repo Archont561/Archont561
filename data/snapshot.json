@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-13",
+  "captured": "2026-12-14",
   "github": {
     "owned": 27,
     "forks": 0,
@@ -501,10 +501,10 @@
       "packages": [
         {
           "name": "crossgrain",
-          "version": "0.0.0",
-          "published": "2026-12-13",
-          "description": "Placeholder Python package",
-          "reserved": true,
+          "version": "0.1.0",
+          "published": "2026-12-14",
+          "description": "Experimental workspace-aware task runner for coordinating project work",
+          "reserved": false,
           "url": "https://pypi.org/project/crossgrain/"
         },
         {
@@ -516,12 +516,28 @@
           "url": "https://pypi.org/project/geoquery-py/"
         },
         {
+          "name": "modelfs",
+          "version": "0.0.0",
+          "published": "2026-12-13",
+          "description": "Placeholder Python package",
+          "reserved": true,
+          "url": "https://pypi.org/project/modelfs/"
+        },
+        {
           "name": "nadir-py",
           "version": "0.0.0",
           "published": "2026-10-15",
           "description": "placeholder",
           "reserved": true,
           "url": "https://pypi.org/project/nadir-py/"
+        },
+        {
+          "name": "narthex",
+          "version": "0.0.0",
+          "published": "2026-12-13",
+          "description": "Placeholder Python package",
+          "reserved": true,
+          "url": "https://pypi.org/project/narthex/"
         },
         {
           "name": "playtest-py",
@@ -732,6 +748,14 @@
           "description": "3D point cloud and mesh processing software",
           "reserved": false,
           "url": "https://prefix.dev/channels/@archont561/archont561/packages/cloudcompare"
+        },
+        {
+          "name": "crossgrain",
+          "version": "0.1.0",
+          "published": "2026-12-14",
+          "description": "Experimental workspace-aware task runner for coordinating project work",
+          "reserved": false,
+          "url": "https://prefix.dev/channels/@archont561/archont561/packages/crossgrain"
         },
         {
           "name": "dem2points",
