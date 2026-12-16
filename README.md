@@ -117,8 +117,8 @@ Maven Central  io.github.archont561    published 0   (reserved names: 1)
 R-universe     archont561              published 0   (reserved names: 1)
 Conda          archont561/archont561   packages 11
 Conda          archont561/geospatial   packages 0
-latest         crossgrain 0.1.0 · PyPI · 2026-12-14
-source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-14
+latest         crossgrain 0.2.0 · PyPI · 2026-12-15
+source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-16
 ```
 <!-- registry:end -->
 
@@ -149,7 +149,7 @@ rather than hand-tuned. No badge service is involved.
 public repositories   27  (authored: 27, forks: 0, archived: 2)
 topic metadata        20/27 repositories
 primary languages     Python 12 · TypeScript 5 · Rust 3 · Astro 1
-source                GitHub REST, captured 2026-12-14
+source                GitHub REST, captured 2026-12-16
 ```
 <!-- repo-hygiene:end -->
 

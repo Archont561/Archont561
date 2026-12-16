@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-14",
+  "captured": "2026-12-16",
   "github": {
     "owned": 27,
     "forks": 0,
@@ -501,8 +501,8 @@
       "packages": [
         {
           "name": "crossgrain",
-          "version": "0.1.0",
-          "published": "2026-12-14",
+          "version": "0.2.0",
+          "published": "2026-12-15",
           "description": "Experimental workspace-aware task runner for coordinating project work",
           "reserved": false,
           "url": "https://pypi.org/project/crossgrain/"
@@ -751,8 +751,8 @@
         },
         {
           "name": "crossgrain",
-          "version": "0.1.0",
-          "published": "2026-12-14",
+          "version": "0.2.0",
+          "published": "2026-12-15",
           "description": "Experimental workspace-aware task runner for coordinating project work",
           "reserved": false,
           "url": "https://prefix.dev/channels/@archont561/archont561/packages/crossgrain"
