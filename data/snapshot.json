@@ -1,5 +1,5 @@
 {
-  "captured": "2026-12-16",
+  "captured": "2026-12-17",
   "github": {
     "owned": 27,
     "forks": 0,
@@ -538,6 +538,14 @@
           "description": "Placeholder Python package",
           "reserved": true,
           "url": "https://pypi.org/project/narthex/"
+        },
+        {
+          "name": "narthex-tools",
+          "version": "0.0.0",
+          "published": "2026-12-17",
+          "description": "Placeholder Python package",
+          "reserved": true,
+          "url": "https://pypi.org/project/narthex-tools/"
         },
         {
           "name": "playtest-py",
