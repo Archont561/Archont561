@@ -6,7 +6,7 @@
 
 [![Portfolio: explore](assets/badges/nav-portfolio.svg)](https://archont561.github.io/)
 [![Docs: notes](assets/badges/nav-docs.svg)](https://archont561.github.io/docs/)
-[![Packages: 24](assets/badges/nav-packages.svg)](https://archont561.github.io/packages/)
+[![Packages: 26](assets/badges/nav-packages.svg)](https://archont561.github.io/packages/)
 <br/>
 
 [![GitHub: 27](assets/badges/nav-github.svg)](https://github.com/Archont561?tab=repositories)
@@ -75,7 +75,7 @@ lists every repository. Stack and registry chips come from the captured snapshot
 | Ecosystem | Namespace | Released |
 | :--- | :--- | :---: |
 | **npm** | `@archont561` | 5 |
-| **PyPI** | `Archont561` | 6 |
+| **PyPI** | `Archont561` | 8 |
 | **crates.io** | `Archont561` | 2 |
 | **Conda** | `archont561/archont561` | 11 |
 
@@ -110,20 +110,20 @@ a `0.0.0` stub or a registered but unbuilt package is never presented as a publi
 <!-- registry:start -->
 ```text
 npm            @archont561             published 5   (reserved names: 4)
-PyPI           Archont561              published 6   (reserved names: 6)
+PyPI           Archont561              published 8   (reserved names: 4)
 crates.io      Archont561              published 2   (reserved names: 9)
 NuGet          Archont561              published 0   (reserved names: 1)
 Maven Central  io.github.archont561    published 0   (reserved names: 1)
 R-universe     archont561              published 0   (reserved names: 1)
 Conda          archont561/archont561   packages 11
 Conda          archont561/geospatial   packages 0
-latest         crossgrain 0.2.0 · PyPI · 2026-12-15
-source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-17
+latest         narthex 0.1.0 · PyPI · 2026-12-17
+source         npm, PyPI, crates.io, NuGet, Maven Central, R-universe, and prefix.dev APIs, captured 2026-12-18
 ```
 <!-- registry:end -->
 
 [![npm @archont561: 5 published](assets/badges/registry-npm.svg)](https://www.npmjs.com/org/archont561)
-[![PyPI Archont561: 6 published](assets/badges/registry-pypi.svg)](https://pypi.org/user/Archont561/)
+[![PyPI Archont561: 8 published](assets/badges/registry-pypi.svg)](https://pypi.org/user/Archont561/)
 [![crates.io Archont561: 2 published](assets/badges/registry-crates.svg)](https://crates.io/users/Archont561)
 [![NuGet Archont561: 1 reserved](assets/badges/registry-nuget.svg)](https://www.nuget.org/profiles/Archont561)
 [![Maven Central io.github.archont561: 1 reserved](assets/badges/registry-maven.svg)](https://central.sonatype.com/namespace/io.github.archont561)
@@ -147,9 +147,9 @@ rather than hand-tuned. No badge service is involved.
 <!-- repo-hygiene:start -->
 ```text
 public repositories   27  (authored: 27, forks: 0, archived: 2)
-topic metadata        20/27 repositories
-primary languages     Python 12 · TypeScript 5 · Rust 3 · Astro 1
-source                GitHub REST, captured 2026-12-17
+topic metadata        21/27 repositories
+primary languages     Python 13 · TypeScript 5 · Rust 3 · Astro 1
+source                GitHub REST, captured 2026-12-18
 ```
 <!-- repo-hygiene:end -->
 

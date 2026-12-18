@@ -1,14 +1,14 @@
 {
-  "captured": "2026-12-17",
+  "captured": "2026-12-18",
   "github": {
     "owned": 27,
     "forks": 0,
     "archived": 2,
-    "titled": 20,
+    "titled": 21,
     "languages": [
       {
         "name": "Python",
-        "count": 12
+        "count": 13
       },
       {
         "name": "TypeScript",
@@ -209,8 +209,14 @@
       },
       {
         "name": "narthex",
-        "language": null,
-        "topics": [],
+        "language": "Python",
+        "topics": [
+          "cli",
+          "code-generation",
+          "developer-tools",
+          "mcp",
+          "python"
+        ],
         "stars": 0
       },
       {
@@ -533,18 +539,18 @@
         },
         {
           "name": "narthex",
-          "version": "0.0.0",
-          "published": "2026-12-13",
-          "description": "Placeholder Python package",
-          "reserved": true,
+          "version": "0.1.0",
+          "published": "2026-12-17",
+          "description": "A CLI framework where the app is the source of truth",
+          "reserved": false,
           "url": "https://pypi.org/project/narthex/"
         },
         {
           "name": "narthex-tools",
-          "version": "0.0.0",
+          "version": "0.1.0",
           "published": "2026-12-17",
-          "description": "Placeholder Python package",
-          "reserved": true,
+          "description": "The developer command line and code-generation tools for Narthex",
+          "reserved": false,
           "url": "https://pypi.org/project/narthex-tools/"
         },
         {
